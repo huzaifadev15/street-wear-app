@@ -2,7 +2,7 @@
 
 client_id = "dee093485140c29aa62026e1d9a3e5ca"
 name = "street-wear-app"
-application_url = "https://example.com"
+application_url = "https://street-wear-app.vercel.app/"
 embedded = true
 
 [access_scopes]
